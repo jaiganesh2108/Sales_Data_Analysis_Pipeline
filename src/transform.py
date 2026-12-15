@@ -1,6 +1,6 @@
 import pandas as pd
 
-def data_trnsform(df):
+def transform_data(df):
 
     #Remove duplicate data
     df = df.drop_duplicates()
