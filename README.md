@@ -4,6 +4,11 @@ A beginner-friendly **ETL (Extract, Transform, Load) Data Engineering project** 
 
 [![Architecture diagram of jaiganesh2108/sales_data_analysis_pipeline](https://gitdiagram.com/jaiganesh2108/sales_data_analysis_pipeline/diagram.png)](https://gitdiagram.com/jaiganesh2108/sales_data_analysis_pipeline?utm_source=readme&utm_medium=picture)
 
+## Work Flow Diagram
+
+<img width="800" height="600" alt="jaiganesh2108-Sales_Data_Analysis_Pipeline-diagram" src="https://github.com/user-attachments/assets/d0a3e271-50c6-4cbb-bdec-3a14ed3ecd39" />
+
+
 ## Project Overview
 
 The Sales Data Analysis Pipeline demonstrates how raw sales data can be processed and converted into structured, analysis-ready data using Python and MySQL.
